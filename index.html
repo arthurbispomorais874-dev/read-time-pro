@@ -35,8 +35,8 @@
 
 
         <!-- Área onde o usuário vai digitar ou colar o texto na caixa para análise das informações-->
-        <section>
-            <h2>Área de Inserção e Análise do texto</h2>
+        <section aria-labelledby="insert-text">
+            <h2 class="h2-insert">Área de Inserção e Análise do texto</h2>
 
             <form>
 
@@ -50,6 +50,35 @@
         </section>
 
         <!-- Resultados da análise - Análise das Métricas -->
+        <section class="section-result">
+            <h2 class="h2-result">Resultados e Métricas</h2>
+
+
+            <dl>
+                <div>
+                    <dt>Tempo estimado de leitura:</dt>
+                    <dd>
+                        <output id="tempo-leitura" for="caixa-de-texto">0 min</output>
+                    </dd>
+                </div>
+
+                <div>
+                    <dt>Total de palavras:</dt>
+                    <dd>
+                        <output class="total-palavras" for="caixa-de-texto">0</output>
+                    </dd>
+                </div>
+
+                <div>
+                    <dt>Total de caracteres:</dt>
+                    <dd>
+                        <output class="total-caracteres" for="caixa-de-texto">0</output>
+                    </dd>
+                </div>
+            </dl>
+
+        </section>
+
         <!--Área para a exibição de palavras-chaves e frequentes -->
 
     </main>
