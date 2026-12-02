@@ -9,13 +9,13 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
         rel="stylesheet">
 
     <!-- Ícone do projeto -->
     <link rel="icon" href="/assets/livro-icone.jpg" type="image/x-icon">
 
-    <!--Link dos arquivos CSS e JavaScript-->
+    <!-- Link dos arquivos CSS e JavaScript -->
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
 
@@ -24,35 +24,33 @@
 
 <body>
 
-    <!-- Adição do main para estruturação do conteúdo e estilização no CSS -->
     <main>
 
-        <!-- Header para as informações do projeto -->
         <header>
             <h1>ReadTimePro 📚</h1>
             <p>Analise a densidade, tempo de leitura e estatísticas dos seus textos.</p>
         </header>
 
-
-        <!-- Área onde o usuário vai digitar ou colar o texto na caixa para análise das informações-->
+        <!-- Seção 1: Entrada do texto -->
+        <!-- O aria-labelledby agora aponta corretamente para o id do <h2> -->
         <section aria-labelledby="insert-text">
-            <h2 class="insert-text">Área de Inserção e Análise do texto</h2>
+            <h2 id="insert-text">Área de Inserção e Análise do texto</h2>
 
             <form>
-
-            <label for="caixa-de-texto">Digite ou cole seu texto aqui:</label>
-            <textarea id="caixa-de-texto"
-                      class="box-text"
-                      min="1"
-                      placeholder="Digite ou cole seu texto aqui..."></textarea>
-
+                <label for="caixa-de-texto">Digite ou cole seu texto aqui:</label>
+                <!-- Substituído 'min' por 'minlength' e adicionado 'rows' para boa usabilidade -->
+                <textarea 
+                    id="caixa-de-texto"
+                    class="box-text"
+                    rows="8"
+                    minlength="1"
+                    placeholder="Digite ou cole seu texto aqui..."></textarea>
             </form>
         </section>
 
-        <!-- Resultados da análise - Análise das Métricas -->
+        <!-- Seção 2: Métricas calculadas -->
         <section aria-labelledby="results-title">
-            <h2 class="results-title">Resultados e Métricas</h2>
-
+            <h2 id="results-title">Resultados e Métricas</h2>
 
             <dl>
                 <div>
@@ -65,29 +63,30 @@
                 <div>
                     <dt>Total de palavras:</dt>
                     <dd>
-                        <output class="total-palavras" for="caixa-de-texto">0</output>
+                        <!-- Ajustado para id para facilitar a manipulação via DOM -->
+                        <output id="total-palavras" for="caixa-de-texto">0</output>
                     </dd>
                 </div>
 
                 <div>
                     <dt>Total de caracteres:</dt>
                     <dd>
-                        <output class="total-caracteres" for="caixa-de-texto">0</output>
+                        <!-- Ajustado para id para manter o padrão -->
+                        <output id="total-caracteres" for="caixa-de-texto">0</output>
                     </dd>
                 </div>
             </dl>
-
         </section>
 
-        <!--Área para a exibição de palavras-chaves e frequentes -->
+        <!-- Seção 3: Palavras-chave -->
         <section aria-labelledby="keywords-title">
-            <h3 class="keywords-title">Palavras-Chave e Frequentes</h3>
-            <ol>
+            <h3 id="keywords-title">Palavras-Chave e Frequentes</h3>
+            <ol id="lista-palavras-frequentes">
                 <li>Nenhuma palavra-chave analisada</li>
             </ol>
         </section>
 
     </main>
-</body>
 
+</body>
 </html>
