@@ -15,5 +15,45 @@ main {
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    height: 100%;
+    gap: 50px;
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    margin-top: 50px;
+    height: 150px;
+    width: 700px;
+    border-radius: 10px;
+}
+
+h1 {
+    font-size: 80px;
+    color: #FCB71B
+}
+
+h1:hover {
+    color:rgb(0, 149, 255);
+    transition: 0.5s;
+}
+
+.subtitle {
+    font-size: 18px;
+    background-color: #FCB71B;
+    border-radius: 20px;
+    text-align: center;
+    color: #1A1B1F;
+    width: 670px;
+    height: 25px;
+    justify-content: center;
+    align-items: center;
+}
+
+.subtitle:hover {
+    background-color:#0073ff;
+    color: white;
+    width: 690px;
+    height: 28px;
+    transition: 0.5s;
 }
