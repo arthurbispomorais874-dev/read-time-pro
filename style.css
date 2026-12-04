@@ -6,9 +6,11 @@
 }
 
 body {
-    height: 210vh;
+    min-height: 210vh;
+    height: auto;
+    background-color: #1A1B1F;
     background-color: #1A1B1F ;
-    padding: 10 20px;
+    padding: 10px 20px;
 }
 
 main {
