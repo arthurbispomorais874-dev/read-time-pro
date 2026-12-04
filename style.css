@@ -110,3 +110,52 @@ textarea:focus {
     transition: 0.5s;
 }
 
+.section-results {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #FFFFFF;
+    width: 700px;
+    min-height: 290px;
+    border-radius: 12px;
+    gap: 5px;
+    text-align: center;
+}
+
+.metrics-list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.h2-result {
+    font-size: 40px;
+    color: #1A1B1F;
+    margin-top: 20px;
+}
+
+dl {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+dt {
+    font-size: 20px;
+    color: #1A1B1F;
+    font-weight: 600;
+    background-color: #FCB71B;
+    width: 400px;
+    border-radius: 15px;
+    height: 25px;
+}
+
+div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
