@@ -8,8 +8,8 @@
 body {
     min-height: 210vh;
     height: auto;
-    background-color: #1A1B1F;
-    background-color: #1A1B1F ;
+    background-color: #76A6E8;
+    background-color: #76A6E8;
     padding: 10px 20px;
 }
 
@@ -33,7 +33,7 @@ header {
 
 h1 {
     font-size: 80px;
-    color: #FCB71B
+    color: #F3A688;
 }
 
 h1:hover {
@@ -43,7 +43,7 @@ h1:hover {
 
 .subtitle {
     font-size: 18px;
-    background-color: #FCB71B;
+    background-color: #F3A688;
     border-radius: 20px;
     text-align: center;
     color: #1A1B1F;
@@ -65,7 +65,7 @@ h1:hover {
     display: flex;
     flex-direction: column;
     align-items: center;
-    background-color: #FFFFFF;
+    background-color: #DDD9F2;
     width: 700px;
     min-height: 400px;
     height: auto;
@@ -102,7 +102,7 @@ textarea {
     field-sizing: content;
     text-align: justify;
     outline: none;
-    border: 1.2px solid #FCB71B;
+    border: 1.2px solid #F3A688;
     border-radius: 5px;
 }
 
@@ -116,7 +116,7 @@ textarea:focus {
     display: flex;
     flex-direction: column;
     align-items: center;
-    background-color: #FFFFFF;
+    background-color: #DDD9F2;
     width: 700px;
     min-height: 290px;
     border-radius: 12px;
@@ -149,7 +149,7 @@ dt {
     font-size: 20px;
     color: #1A1B1F;
     font-weight: 600;
-    background-color: #FCB71B;
+    background-color: #F3A688;
     width: 400px;
     border-radius: 15px;
     height: 25px;
@@ -166,7 +166,7 @@ div {
     display: flex;
     flex-direction: column;
     align-items: center;
-    background-color: #FFFFFF;
+    background-color: #DDD9F2;
     width: 700px;
     min-height: 290px;
     height: auto;
@@ -195,7 +195,7 @@ footer p {
 }
 
 a {
-    color: #FCB71B;
+    color: #F3A688;
     text-decoration: none;
     font-weight: 600;
 }
